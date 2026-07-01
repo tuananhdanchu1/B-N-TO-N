@@ -1,0 +1,6 @@
+{
+  "name": "Bản Đồ Tư Duy Toán Học THPT",
+  "description": "Bản đồ tương tác 3D toàn diện chương trình Toán phổ thông mới (Lớp 10, 11, 12) tích hợp Trợ lý Trắc nghiệm & Giảng giải thông minh bằng AI.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
